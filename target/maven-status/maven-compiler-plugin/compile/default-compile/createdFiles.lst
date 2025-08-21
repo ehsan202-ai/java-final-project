@@ -1,0 +1,6 @@
+com\shopcart\Main.class
+com\shopcart\ShopManager.class
+com\shopcart\Product.class
+com\shopcart\Cart.class
+com\shopcart\CartItem.class
+com\shopcart\User.class
